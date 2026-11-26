@@ -1,0 +1,15 @@
+Court documents
+
+The decisions and reviews in this repository are taken from the court-practice data bank (БД «Судебная практика») of
+the National Legal Internet Portal of the Republic of Belarus (https://pravo.by/), operated by the National Centre of
+Legislation and Legal Research. Official documents, including court decisions, are not objects of copyright under the
+Law of the Republic of Belarus No. 262-З of 17 May 2011 "On Copyright and Related Rights", art. 8. Arbitration awards
+are reproduced as published on the portal.
+
+Changes made by Lexifina: each document was converted to Markdown, one paragraph per line, with spacing, quotes and
+dashes normalised. The wording was not changed. The publisher does not endorse this repository.
+
+Lexifina's work
+
+Lexifina's own contributions (the arrangement of the history, the commit messages and the tools) are dedicated to the
+public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
