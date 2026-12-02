@@ -1,0 +1,11 @@
+{
+  "path": "belarus/national/caselaw",
+  "name": "Case law: Беларусь: судебная практика в git",
+  "language": "ru",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "by/national/caselaw",
+  "coverage": "2,502 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
